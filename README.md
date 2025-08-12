@@ -52,7 +52,7 @@ The insights aim to help businesses **optimize product inventory, pricing strate
 
 ## 🚀 How to Use
 1. **Download Dataset:** Get the `ecommerce_data.csv` from the `data/` folder.
-2. **Open Power BI File:** Load the `ecommerce_analysis.pbix` file in Power BI Desktop.
+2. **Open Power BI File:** Load the `E-commerce sales analysis.pbix` file in Power BI Desktop.
 3. **Explore Dashboard:** Interact with filters and visuals for detailed insights.
 
 ---
